@@ -87,5 +87,3 @@ A robust backend API for a task management application, built with **Node.js**, 
 └── ...
 ```
 
-## 🤝 Contributing
-Feel free to open issues or submit pull requests to improve the project!
